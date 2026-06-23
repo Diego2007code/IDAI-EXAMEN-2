@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <title>Recibo Telefonico</title>
+<link rel="stylesheet" href="style.css">
+
+<div class="container">
+    <div class="header">
+        <h1>Recibo Telefonico</h1>
+    </div>
+    <div class="content">
+    <label for="plan">Seleccione su plan:</label>
+    <input type="radio" id="plan1" name="plan" value="plan1">
+    <label for="plan1">●Solo teléfono (100 MXN)</label><br>
+    <input type="radio" id="plan2" name="plan" value="plan2">
+    <label for="plan2">● Teléfono + Internet (200 MXN)</label><br>
+    <input type="radio" id="plan3" name="plan" value="plan3">
+    <label for="plan3">● Teléfono + Internet + TV (300 MXN)</label>
+    </div>
+    <div class="footer">
+        <p>Gracias por su pago.</p>
+    </div>
+    <h2>Otros Servicios</h2>
+    <label for="payment">Otros servicios:</label>
+    <checkbox id="payment" name="payment">
+        <input type="checkbox" id="service1" name="service1" value="service1">
+        <label for="service1">● Antivirus (50 MXN)</label><br>
+        <input type="checkbox" id="service2" name="service2" value="service2">
+        <label for="service2">● Servicio de Nube (100 MXN)</label> 
+        <input type="checkbox" id="service3" name="service3" value="service3">
+        <label for="service3">● Servicio Web (150 MXN)</label>
+    </checkbox>
+
+    <h3>Paquetes</h3>
+    <label for="package">Paquetes:</label>
+    <select id="package" name="package">
+        <option value="Residencial">Residencial (100 MXN)</option>
+        <option value="PYMES">PYMES (200 MXN)</option>
+        <option value="Empresas">Empresas (300 MXN)</option>
+    </select>
+
+    <h4>Total a Pagar</h4>
+    <button id="calculate">Calcular Total</button>
+    <p id="total">Total: 3900 MXN</p>
+
+</body>
+</html>
